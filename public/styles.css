@@ -226,3 +226,29 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *:before, *:after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+@media (max-width: 700px) {
+  .desktop-nav.mobile-open {
+    display: flex;
+    position: absolute;
+    z-index: 25;
+    top: 58px;
+    left: 12px;
+    right: 12px;
+    flex-direction: column;
+    gap: 0;
+    padding: 9px;
+    border: 1px solid rgba(37,46,27,.14);
+    border-radius: 14px;
+    background: #f7ffe9;
+    box-shadow: 0 14px 35px rgba(40,57,24,.2);
+  }
+  .desktop-nav.mobile-open a {
+    padding: 12px 10px;
+    color: #26321c;
+  }
+  .desktop-nav.mobile-open a.nav-active:after {
+    display: none;
+  }
+}
